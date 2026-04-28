@@ -1,0 +1,30 @@
+{
+  "name": "card",
+  "summary": "Cards group related information, metadata, and lightweight actions.",
+  "structure": [
+    "title",
+    "supporting copy",
+    "content area",
+    "optional actions"
+  ],
+  "dos": [
+    "Use cards to separate related information into scannable units.",
+    "Keep internal spacing consistent with spacing.4, spacing.6, or spacing.8 according to density.",
+    "Use a subtle surface or border before adding stronger decoration."
+  ],
+  "donts": [
+    "Do not overload a single card with unrelated actions.",
+    "Do not mix more than one visual emphasis style inside the same card.",
+    "Do not create deep nested card stacks unless the workflow truly needs them."
+  ],
+  "aiHints": {
+    "preferredSurface": "color.surface",
+    "preferredBorder": "color.border",
+    "preferredRadius": "radius.lg",
+    "preferredShadow": "shadow.sm",
+    "compactPadding": "spacing.4",
+    "recommendedPadding": "spacing.6",
+    "roomyPadding": "spacing.8",
+    "recommendedGap": "spacing.3"
+  }
+}

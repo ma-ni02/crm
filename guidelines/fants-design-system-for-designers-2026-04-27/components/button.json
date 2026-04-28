@@ -1,0 +1,50 @@
+{
+  "name": "button",
+  "summary": "Use buttons for deliberate user actions with clear hierarchy.",
+  "variants": [
+    "primary",
+    "secondary",
+    "ghost",
+    "destructive",
+    "cta",
+    "loading"
+  ],
+  "dos": [
+    "Use primary buttons for the single strongest action in a local section.",
+    "Use only one primary button per screen or local decision area.",
+    "Place secondary on the left and primary on the right when actions are paired.",
+    "Keep labels short and action-oriented.",
+    "Use secondary buttons when another action must be visible but lower emphasis.",
+    "Use color.primary for normal primary actions; this color comes from the latest FANTS Brand Asset.",
+    "Reserve the CTA gradient for conversion-critical actions and pair it with the CTA shadow.",
+    "Use destructive buttons for important or irreversible operations and pair them with a confirmation flow.",
+    "Use noun-like labels for object-specific actions, such as 保存 or 削除.",
+    "Use verb labels when the button starts a task where the object is chosen afterwards, such as 投票する or 購入する."
+  ],
+  "donts": [
+    "Do not place multiple primary buttons next to each other.",
+    "Do not use ghost buttons for destructive confirmation.",
+    "Do not rely on color alone to communicate disabled state.",
+    "Do not use the older blue or black primary rule from the common guideline node when the surface follows the latest FANTS Brand Asset.",
+    "Do not label object-specific actions with unnecessary verbs, such as 保存する when 保存 is enough."
+  ],
+  "aiHints": {
+    "preferredPadding": "spacing.4 and spacing.3",
+    "preferredRadius": "radius.sm",
+    "textStyle": "typography.pc.ui.ctaSmall",
+    "primaryFill": "color.primary",
+    "primaryText": "color.text",
+    "primaryHoverFill": "color.primaryStrong",
+    "primaryHoverText": "color.textOnDark",
+    "secondaryFill": "color.surface",
+    "secondaryText": "color.text",
+    "secondaryBorder": "color.border",
+    "ctaFill": "linear-gradient(90deg, color.ctaFrom, color.ctaTo)",
+    "ctaShadow": "shadow.cta",
+    "destructiveFill": "color.danger",
+    "destructiveHoverFill": "color.dangerHover",
+    "destructiveText": "#FFFCFC",
+    "smallButtonMinWidth": "none",
+    "mediumButtonMinWidth": "106px"
+  }
+}

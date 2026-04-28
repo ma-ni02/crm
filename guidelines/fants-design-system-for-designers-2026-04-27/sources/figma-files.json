@@ -1,0 +1,59 @@
+[
+  {
+    "name": "README",
+    "type": "guidance",
+    "role": "Primary design-system guidance and operating rules.",
+    "url": "https://www.figma.com/design/zLh2WkgDxCmWkBBiB5kSFP/README?m=auto&t=pylhd3OziLK7gEV2-6",
+    "nodeId": "1:671"
+  },
+  {
+    "name": "common-design-system",
+    "type": "foundations",
+    "role": "Shared spacing, color references, and radius primitives.",
+    "url": "https://www.figma.com/design/YqtABepcN0c3zQqHfT33dN/%F0%9F%8E%A8FANTS%E5%85%B1%E9%80%9A%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0?node-id=88-158",
+    "nodeId": "88:158"
+  },
+  {
+    "name": "common-design-system-detail",
+    "type": "foundations",
+    "role": "Captured common design-system guideline page/canvas for writing, device, UI components, information architecture, and design-system operation. Use for behavior and wording; brand-asset remains the color authority.",
+    "url": "https://www.figma.com/design/YqtABepcN0c3zQqHfT33dN/%F0%9F%8E%A8FANTS%E5%85%B1%E9%80%9A%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0?node-id=3493-278&m=dev&t=p6RsCFxjXKHBbxuv-1",
+    "nodeId": "3493:278",
+    "captureStatus": "captured_via_figma_mcp"
+  },
+  {
+    "name": "app-component",
+    "type": "components",
+    "role": "Application UI components and in-product interaction patterns.",
+    "url": "https://www.figma.com/design/AjcxzAdkGePfdD96AVAu8n/%F0%9F%A7%A9app-Component?m=auto&t=pylhd3OziLK7gEV2-6",
+    "nodeId": "287:604"
+  },
+  {
+    "name": "web-component",
+    "type": "components",
+    "role": "Marketing or external web component patterns.",
+    "url": "https://www.figma.com/design/f3HTYSdqzKBI8KBXfifuwT/%F0%9F%A7%A9web-component?m=auto&t=pylhd3OziLK7gEV2-6",
+    "nodeId": "0:1"
+  },
+  {
+    "name": "illustration-guide",
+    "type": "illustration",
+    "role": "Illustration usage and art-direction reference.",
+    "url": "https://www.figma.com/design/4MQvLSJPhJXKl4YFXNWey3/illustration_guide?m=auto&t=pylhd3OziLK7gEV2-6",
+    "nodeId": "145:2"
+  },
+  {
+    "name": "font-awesome-7",
+    "type": "icons",
+    "role": "Canonical icon source for operational UI and utility glyphs.",
+    "url": "https://www.figma.com/design/xBg1BDaqoxF3hkMWCUUHFL/Font-Awesome-7-Icon-Component--Community-?m=auto&t=pylhd3OziLK7gEV2-6",
+    "nodeId": "14:0"
+  },
+  {
+    "name": "brand-asset",
+    "type": "brand",
+    "role": "Primary brand foundations for color, typography, spacing, radius, CTA, and shadow rules.",
+    "url": "https://www.figma.com/design/JCagoTursMlHbZEZwN7WxS/%F0%9F%91%91-FANTS-Brand-Asset?t=GTv8XiiBCNzjWzG9-0",
+    "nodeId": "163:3320"
+  }
+]

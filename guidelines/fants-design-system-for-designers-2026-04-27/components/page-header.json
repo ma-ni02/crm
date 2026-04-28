@@ -1,0 +1,30 @@
+{
+  "name": "page-header",
+  "summary": "Page headers anchor a web section with a title and optional breadcrumb context.",
+  "variants": [
+    "hasBreadcrumb=false",
+    "hasBreadcrumb=true"
+  ],
+  "structure": [
+    "optional breadcrumb",
+    "title",
+    "optional supporting text or actions"
+  ],
+  "dos": [
+    "Use a breadcrumb only when the user needs hierarchy context above the current page.",
+    "Keep the title visually dominant and aligned to the shared 24px desktop heading scale.",
+    "Preserve generous top and bottom spacing so the header establishes rhythm for the section."
+  ],
+  "donts": [
+    "Do not add breadcrumbs when the section is already top-level.",
+    "Do not overload the header with multiple dense control rows.",
+    "Do not switch to app typography for outward-facing web page headers."
+  ],
+  "aiHints": {
+    "titleStyle": "typography.pc.title.h3",
+    "metaStyle": "typography.pc.body.base",
+    "preferredSpacing": "spacing.extraSmall and spacing.small",
+    "activeBorderColor": "color.borderActive",
+    "sourceNodeId": "67:164"
+  }
+}

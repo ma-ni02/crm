@@ -1,0 +1,134 @@
+{
+  "updatedAt": "2026-04-25",
+  "purpose": "Machine-readable source coverage for AI agents consuming the FANTS design system.",
+  "policy": {
+    "doNotInferUncapturedFigmaValues": true,
+    "rule": "Use captured sources as design rules. Treat the Brand Asset node 163:3320 as the latest foundation authority. Treat common guideline nodes as supporting behavior and wording guidance unless they match the Brand Asset tokens.",
+    "conflictResolution": [
+      "Component-specific captured rules win for that component.",
+      "The Brand Asset node 163:3320 wins for shared color, typography, CTA, radius, shadow, and spacing foundations.",
+      "Common design-system primitives fill gaps only when they are captured.",
+      "Common guideline values that use older blue or black primary colors must not override the latest Brand Asset green primary."
+    ]
+  },
+  "activeRuleSources": [
+    {
+      "name": "brand-asset",
+      "nodeId": "163:3320",
+      "status": "captured",
+      "authority": "primary",
+      "appliesTo": [
+        "color",
+        "typography",
+        "spacing",
+        "radius",
+        "shadow",
+        "cta"
+      ]
+    },
+    {
+      "name": "common-design-system",
+      "nodeId": "88:158",
+      "status": "captured_partial",
+      "authority": "supporting",
+      "appliesTo": [
+        "spacing",
+        "radius",
+        "shared color references"
+      ]
+    },
+    {
+      "name": "app-component",
+      "nodeId": "287:604",
+      "status": "captured_partial",
+      "authority": "component_specific",
+      "appliesTo": [
+        "dialogs",
+        "buttons",
+        "dense app UI",
+        "modal overlays"
+      ]
+    },
+    {
+      "name": "web-component",
+      "nodeId": "0:1",
+      "status": "captured_partial",
+      "authority": "component_specific",
+      "appliesTo": [
+        "marketing surfaces",
+        "page headers",
+        "external web UI"
+      ]
+    },
+    {
+      "name": "common-design-system-detail",
+      "nodeId": "3493:278",
+      "status": "captured_via_figma_mcp",
+      "authority": "supporting_guidelines",
+      "coverageScope": "linked_figma_page_canvas_full_metadata",
+      "metadataNodeCount": 1459,
+      "pageWideCoverage": true,
+      "fileWideCoverage": false,
+      "appliesTo": [
+        "writing rules",
+        "message rules",
+        "device coverage",
+        "button hierarchy",
+        "chips behavior",
+        "switch behavior",
+        "icon button behavior",
+        "breadcrumb behavior",
+        "pagination behavior",
+        "link behavior",
+        "loading behavior",
+        "alert behavior",
+        "modal dialog behavior",
+        "dialog behavior",
+        "toast behavior",
+        "overlay behavior",
+        "banner behavior",
+        "label behavior",
+        "table behavior",
+        "tooltip behavior",
+        "upload behavior",
+        "text field behavior",
+        "select behavior",
+        "textarea behavior",
+        "checkbox behavior",
+        "radio button behavior",
+        "toggle button behavior",
+        "information architecture state rules",
+        "design system operation rules"
+      ],
+      "limitation": "Covers the linked page/canvas node 3493:278, not every page in the Figma file. Contains older blue and black primary values. Use as behavioral guidance, not as current color authority."
+    }
+  ],
+  "currentFoundationTruth": {
+    "surface": "#ffffff",
+    "surfaceSubtle": "#f9fafb",
+    "surfaceMuted": "#f3f4f6",
+    "text": "#1f2c3e",
+    "textMuted": "#4b5563",
+    "textTertiary": "#9ca3af",
+    "border": "#e5e7eb",
+    "primary": "#00cbb5",
+    "primaryStrong": "#00a593",
+    "primarySoft": "#e6faf7",
+    "ctaFrom": "#ffbcac",
+    "ctaTo": "#ff5270",
+    "defaultJapaneseFont": "Noto Sans JP",
+    "webJapaneseFallback": "Hiragino Sans",
+    "primaryButtonRule": "Use green primary fill from Brand Asset for branded primary actions. Do not use the older blue or black primary rule as the current brand color.",
+    "ctaRule": "Use the coral gradient only for dedicated CTA moments, not for generic primary actions.",
+    "latestColorAuthority": "FANTS Brand Asset node 163:3320 captured via Figma MCP on 2026-04-25"
+  },
+  "consumerChecklist": [
+    "Read DESIGN.md for narrative guidance.",
+    "Read tokens/*.json for exact implementation values.",
+    "Read components/*.json before generating a component.",
+    "Read sources/source-coverage.json before citing Figma provenance.",
+    "You may claim page/canvas-level coverage for common-design-system-detail node 3493:278 as of the 2026-04-25 MCP metadata capture.",
+    "Do not claim file-wide coverage for common-design-system-detail until all Figma pages or file page IDs have been captured.",
+    "If a required Figma value is not present in the MCP capture, ask for a new Figma MCP extraction instead of guessing."
+  ]
+}

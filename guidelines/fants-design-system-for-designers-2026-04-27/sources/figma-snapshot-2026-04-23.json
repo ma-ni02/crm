@@ -1,0 +1,203 @@
+{
+  "capturedAt": "2026-04-24",
+  "method": "Figma Desktop MCP",
+  "nodes": {
+    "readmeIndex": {
+      "file": "README",
+      "nodeId": "1:671",
+      "pageName": "目次　🧑‍💻＆🎨",
+      "notes": [
+        "The README index links to the shared design-system source files.",
+        "The visible system groups are common design system, app design system, and web design system."
+      ]
+    },
+    "commonDesignSystem": {
+      "file": "common-design-system",
+      "nodeId": "88:158",
+      "pageName": "Spacing",
+      "variables": {
+        "Text/Default/DEFAULT": "#1f2c3e",
+        "Spacing/none": "0",
+        "Spacing/extraLarge": "24",
+        "Spacing/fourExtraLarge": "40",
+        "BorderRadius/xl": "24",
+        "reference/color/scale/green/500": "#00cbb5",
+        "reference/color/scale/green/50": "#e6faf7",
+        "reference/color/scale/white/1000": "#ffffff"
+      }
+    },
+    "commonDesignSystemDetail": {
+      "file": "common-design-system",
+      "nodeId": "3493:278",
+      "pageName": "guideline",
+      "captureStatus": "captured_via_figma_mcp",
+      "url": "https://www.figma.com/design/YqtABepcN0c3zQqHfT33dN/%F0%9F%8E%A8FANTS%E5%85%B1%E9%80%9A%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0?node-id=3493-278&m=dev&t=p6RsCFxjXKHBbxuv-1",
+      "variables": {
+        "Text/Default/DEFAULT": "#202020",
+        "Text/Muted/DEFAULT": "#8d8d8d",
+        "Background/Default/Surface/DEFAULT": "#ffffff",
+        "Background/Primary/DEFAULT": "#0090ff",
+        "Text/Primary/DEFAULT": "#0d74ce",
+        "Button/PrimaryBlack/Background/DEFAULT": "#202020",
+        "Button/PrimaryBlack/text": "#ffffff",
+        "Button/Secondry/Background/DEFAULT": "#ffffff",
+        "BorderColor/Default/DEFAULT": "#d9d9d9",
+        "BorderColor/Primary/active": "#5eb1ef",
+        "Spacing/twoExtraSmall": "4",
+        "Spacing/extraSmall": "6",
+        "Spacing/small": "8",
+        "Spacing/medium": "12",
+        "Spacing/large": "16",
+        "Spacing/extraLarge": "24",
+        "BorderRadius/sm": "8",
+        "BorderRadius/lg": "16"
+      },
+      "activeFallbackSources": [
+        "brandAsset",
+        "commonDesignSystem",
+        "appDialog",
+        "webComponent",
+        "webPageHeader"
+      ],
+      "notes": [
+        "Captured through Figma Desktop MCP direct JSON-RPC on 2026-04-25.",
+        "This node contains writing, message, device, Button, Chips, Switch, and interaction-state guidance.",
+        "Some variables in this node contain older blue or black primary values.",
+        "Use this node for behavior and wording guidance. Do not let its older primary colors override the latest Brand Asset green primary."
+      ]
+    },
+    "appDialog": {
+      "file": "app-component",
+      "nodeId": "287:604",
+      "pageName": "Dialog",
+      "variables": {
+        "system/typography/title/large/fontFamily": "SF Pro",
+        "system/typography/title/large/fontSize": "24",
+        "system/typography/body/medium/fontSize": "16",
+        "system/typography/label/extraLarge-bold/fontSize": "16",
+        "BorderRadius/sm": "4",
+        "Button/Primary/Background/DEFAULT": "#00cbb5",
+        "Button/Primary/Text/DEFAULT": "#1f2c3e",
+        "Button/Primary/Background/Hover": "#00a593",
+        "Button/Secondry/Background/DEFAULT": "#ffffff",
+        "Overlay/Dark": "#00000099"
+      }
+    },
+    "webComponent": {
+      "file": "web-component",
+      "nodeId": "0:1",
+      "pageName": "Latest",
+      "variables": {
+        "system/typography/headline/medium/fontFamily": "Hiragino Sans",
+        "system/typography/headline/medium/fontSize": "32",
+        "system/typography/title/large/fontSize": "24",
+        "system/typography/label/extraLarge/fontSize": "16",
+        "Typography / UI / 72 / Bold": "72",
+        "PRIMARY": "#1f2c3e",
+        "BorderColor/Primary/active": "#00cbb5",
+        "Text/Muted/DEFAULT": "#4b5563"
+      }
+    },
+    "webPageHeader": {
+      "file": "web-component",
+      "nodeId": "67:164",
+      "pageName": "PageHeader",
+      "variables": {
+        "PRIMARY": "#1f2c3e",
+        "system/typography/title/large/fontFamily": "Hiragino Sans",
+        "system/typography/title/large/fontSize": "24",
+        "system/typography/label/extraLarge/fontSize": "16",
+        "Spacing/extraSmall": "8",
+        "Spacing/small": "12",
+        "BorderColor/Primary/active": "#00cbb5",
+        "BorderColor/Default/DEFAULT": "#e5e7eb"
+      },
+      "notes": [
+        "Variants visible in the source are hasBreadcrumb=false and hasBreadcrumb=true.",
+        "The component uses web typography and a compact spacing pair of 8 and 12."
+      ]
+    },
+    "illustrationGuide": {
+      "file": "illustration-guide",
+      "nodeId": "145:2",
+      "pageName": "cover",
+      "notes": [
+        "Large geometric vector groups and cover compositions are present.",
+        "1600x960 cover compositions use layered ellipses, abstract vectors, and simple grouped objects.",
+        "Illustration guidance appears asset- and composition-focused rather than token-driven."
+      ]
+    },
+    "fontAwesome": {
+      "file": "font-awesome-7",
+      "nodeId": "14:0",
+      "pageName": "Component",
+      "notes": [
+        "Available packs shown in the file are Brands, 7 Free, and 7 Pro.",
+        "Preview frames distinguish mono, duo, and notdog duo styles.",
+        "Instruction panel specifies icon-name text properties and duotone suffix rules using # and ##."
+      ]
+    },
+    "brandAsset": {
+      "file": "brand-asset",
+      "nodeId": "163:3320",
+      "pageName": "Color / Typography",
+      "variables": {
+        "green/500": "#00cbb5",
+        "green/600": "#00a593",
+        "green/50": "#e6faf7",
+        "green/100": "#ccf5ef",
+        "green/200": "#99ebde",
+        "green/300": "#66e0ce",
+        "green/400": "#33d6be",
+        "green/700": "#007f71",
+        "green/800": "#00594f",
+        "green/900": "#00332d",
+        "green/950": "#001a17",
+        "text/primary": "#1f2c3e",
+        "text/secondary": "#4b5563",
+        "text/tertiary": "#9ca3af",
+        "text/on-dark": "#ffffff",
+        "text/link": "#00a593",
+        "text/link-hover": "#007f71",
+        "bg/base": "#ffffff",
+        "bg/subtle": "#f9fafb",
+        "bg/muted": "#f3f4f6",
+        "bg/disabled": "#e5e7eb",
+        "bg/dark": "#1f2937",
+        "bg/darker": "#1f2c3e",
+        "border/default": "#e5e7eb",
+        "border/subtle": "#f3f4f6",
+        "border/strong": "#d1d5db",
+        "border/focus": "#00cbb5",
+        "cta/from": "#ffbcac",
+        "cta/to": "#ff5270",
+        "space/2": "8",
+        "space/3": "12",
+        "space/4": "16",
+        "space/5": "20",
+        "space/6": "24",
+        "space/8": "32",
+        "space/16": "64",
+        "space/20": "80",
+        "radius/sm": "8",
+        "radius/lg": "12",
+        "radius/xl": "20",
+        "radius/full": "9999",
+        "Shadow/Small": "Effect(type: DROP_SHADOW, color: #1F2C3E0F, offset: (0, 4), radius: 16, spread: 0)",
+        "Shadow/Medium": "Effect(type: DROP_SHADOW, color: #1F2C3E14, offset: (0, 8), radius: 24, spread: 0)",
+        "Shadow/Large": "Effect(type: DROP_SHADOW, color: #1F2C3E1A, offset: (0, 24), radius: 80, spread: 0)",
+        "Shadow/CTA": "Effect(type: DROP_SHADOW, color: #FF527059, offset: (0, 6), radius: 20, spread: 0)",
+        "PC/Title/h3": "Font(family: \"Noto Sans JP\", style: Bold, size: 24, weight: 700, lineHeight: 1.399999976158142, letterSpacing: 0)",
+        "PC/Body/Base": "Font(family: \"Noto Sans JP\", style: Regular, size: 16, weight: 400, lineHeight: 1.7999999523162842, letterSpacing: 0)"
+      },
+      "notes": [
+        "Captured through Figma Desktop MCP direct JSON-RPC on 2026-04-25.",
+        "This file overrides generic common-design-system foundations for current colors.",
+        "CTA buttons use a dedicated warm gradient from cta/from to cta/to and a dedicated CTA shadow.",
+        "Buttons and inputs use radius/sm, cards use radius/lg, badges and avatars use radius/full.",
+        "Shadow/Small is assigned to cards and tables, while Shadow/Medium is assigned to modals and form cards.",
+        "space/4 is the standard padding and gap, while space/16 and space/20 are the recommended desktop section paddings."
+      ]
+    }
+  }
+}

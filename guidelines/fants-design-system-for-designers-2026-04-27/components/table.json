@@ -1,0 +1,27 @@
+{
+  "name": "table",
+  "summary": "Tables present dense structured records where row comparison matters.",
+  "structure": [
+    "caption or heading",
+    "column headers",
+    "rows",
+    "optional row actions"
+  ],
+  "dos": [
+    "Align text and numeric columns consistently.",
+    "Use muted borders and whitespace before stronger decoration.",
+    "Keep row actions predictable across the table."
+  ],
+  "donts": [
+    "Do not use tables for small one-off detail groups.",
+    "Do not overload rows with many competing actions.",
+    "Do not hide key status information behind hover-only states."
+  ],
+  "aiHints": {
+    "preferredSurface": "color.surface",
+    "preferredBorder": "color.border",
+    "preferredShadow": "shadow.sm",
+    "headerTextStyle": "typography.pc.ui.ctaSmall",
+    "cellTextStyle": "typography.pc.body.base"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "typography": {
+    "pc": {
+      "title": {
+        "h1": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "48px",
+          "lineHeight": "67.2px"
+        },
+        "h2": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "36px",
+          "lineHeight": "50.4px"
+        },
+        "h3": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "24px",
+          "lineHeight": "33.6px"
+        },
+        "h4": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "20px",
+          "lineHeight": "28px"
+        },
+        "h5": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "18px",
+          "lineHeight": "25.2px"
+        }
+      },
+      "body": {
+        "large": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "500",
+          "fontSize": "18px",
+          "lineHeight": "32.4px"
+        },
+        "base": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "400",
+          "fontSize": "16px",
+          "lineHeight": "28.8px"
+        },
+        "medium": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "400",
+          "fontSize": "14px",
+          "lineHeight": "25.2px"
+        },
+        "small": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "400",
+          "fontSize": "12px",
+          "lineHeight": "19.2px"
+        }
+      },
+      "ui": {
+        "ctaLarge": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "18px",
+          "lineHeight": "25.2px"
+        },
+        "ctaSmall": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "14px",
+          "lineHeight": "19.6px"
+        },
+        "caption": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "400",
+          "fontSize": "12px",
+          "lineHeight": "16.8px"
+        }
+      }
+    },
+    "sp": {
+      "title": {
+        "h1": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "36px",
+          "lineHeight": "50.4px"
+        },
+        "h2": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "28px",
+          "lineHeight": "39.2px"
+        },
+        "h3": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "20px",
+          "lineHeight": "28px"
+        },
+        "h4": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "18px",
+          "lineHeight": "25.2px"
+        },
+        "h5": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "17px",
+          "lineHeight": "23.8px"
+        }
+      },
+      "body": {
+        "large": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "500",
+          "fontSize": "17px",
+          "lineHeight": "30.6px"
+        },
+        "base": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "400",
+          "fontSize": "14px",
+          "lineHeight": "25.2px"
+        },
+        "medium": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "400",
+          "fontSize": "12px",
+          "lineHeight": "21.6px"
+        }
+      },
+      "ui": {
+        "cta": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "700",
+          "fontSize": "17px",
+          "lineHeight": "23.8px"
+        },
+        "caption": {
+          "fontFamily": "Noto Sans JP",
+          "fontWeight": "400",
+          "fontSize": "12px",
+          "lineHeight": "16.8px"
+        }
+      }
+    }
+  }
+}

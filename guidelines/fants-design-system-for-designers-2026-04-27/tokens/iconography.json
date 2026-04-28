@@ -1,0 +1,12 @@
+{
+  "iconography": {
+    "source": { "value": "Font Awesome 7" },
+    "defaultSize": { "value": "20px" },
+    "denseSize": { "value": "16px" },
+    "touchTarget": { "value": "32px" },
+    "strokeWeight": { "value": "1.5" },
+    "packs": { "value": "brands, 7 free, 7 pro" },
+    "styles": { "value": "mono, duo, notdog duo" },
+    "duotoneSuffixRule": { "value": "use # for primary and ## for secondary icon-name layers" }
+  }
+}

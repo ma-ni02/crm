@@ -1,0 +1,29 @@
+{
+  "name": "empty-state",
+  "summary": "Empty states explain missing data and guide the user toward the next useful action.",
+  "structure": [
+    "optional illustration",
+    "short title",
+    "supporting copy",
+    "single next action"
+  ],
+  "dos": [
+    "Use illustrations sparingly for onboarding, success, or no-data moments.",
+    "Keep copy concrete and action-oriented.",
+    "Present one clear next step before offering secondary links.",
+    "Favor bold geometric compositions with simple vector groupings and large circular color fields."
+  ],
+  "donts": [
+    "Do not use illustrations in dense operational tables or cramped dialogs.",
+    "Do not add multiple competing primary actions.",
+    "Do not turn empty states into promotional surfaces.",
+    "Do not introduce hyper-detailed character scenes when the existing guide is abstract and shape-driven."
+  ],
+  "aiHints": {
+    "preferredIllustrationSurface": "illustration.surface",
+    "headlineStyle": "typography.pc.title.h3",
+    "bodyStyle": "typography.pc.body.base",
+    "illustrationTone": "illustration.tone",
+    "accentColor": "color.primary"
+  }
+}

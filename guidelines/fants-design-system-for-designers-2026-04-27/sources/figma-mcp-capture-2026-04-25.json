@@ -1,0 +1,324 @@
+{
+  "capturedAt": "2026-04-25",
+  "method": "Figma Desktop MCP direct JSON-RPC",
+  "captures": {
+    "brandAsset": {
+      "file": "brand-asset",
+      "nodeId": "163:3320",
+      "url": "https://www.figma.com/design/JCagoTursMlHbZEZwN7WxS/%F0%9F%91%91-FANTS-Brand-Asset?node-id=163-3320&t=AezSrP18TUGkoZUl-1",
+      "authority": "primary_for_foundation_tokens",
+      "variables": {
+        "green/50": "#e6faf7",
+        "green/100": "#ccf5ef",
+        "green/200": "#99ebde",
+        "green/300": "#66e0ce",
+        "green/400": "#33d6be",
+        "green/500": "#00cbb5",
+        "green/600": "#00a593",
+        "green/700": "#007f71",
+        "green/800": "#00594f",
+        "green/900": "#00332d",
+        "green/950": "#001a17",
+        "text/primary": "#1f2c3e",
+        "text/secondary": "#4b5563",
+        "text/tertiary": "#9ca3af",
+        "text/on-dark": "#ffffff",
+        "text/link": "#00a593",
+        "text/link-hover": "#007f71",
+        "bg/base": "#ffffff",
+        "bg/subtle": "#f9fafb",
+        "bg/muted": "#f3f4f6",
+        "bg/disabled": "#e5e7eb",
+        "bg/dark": "#1f2937",
+        "bg/darker": "#1f2c3e",
+        "border/default": "#e5e7eb",
+        "border/subtle": "#f3f4f6",
+        "border/strong": "#d1d5db",
+        "border/focus": "#00cbb5",
+        "cta/from": "#ffbcac",
+        "cta/to": "#ff5270",
+        "space/2": "8",
+        "space/3": "12",
+        "space/4": "16",
+        "space/5": "20",
+        "space/6": "24",
+        "space/8": "32",
+        "space/16": "64",
+        "space/20": "80",
+        "radius/sm": "8",
+        "radius/lg": "12",
+        "radius/xl": "20",
+        "radius/full": "9999",
+        "Shadow/Small": "Effect(type: DROP_SHADOW, color: #1F2C3E0F, offset: (0, 4), radius: 16, spread: 0)",
+        "Shadow/Medium": "Effect(type: DROP_SHADOW, color: #1F2C3E14, offset: (0, 8), radius: 24, spread: 0)",
+        "Shadow/Large": "Effect(type: DROP_SHADOW, color: #1F2C3E1A, offset: (0, 24), radius: 80, spread: 0)",
+        "Shadow/CTA": "Effect(type: DROP_SHADOW, color: #FF527059, offset: (0, 6), radius: 20, spread: 0)",
+        "PC/Title/h3": "Font(family: \"Noto Sans JP\", style: Bold, size: 24, weight: 700, lineHeight: 1.399999976158142, letterSpacing: 0)",
+        "PC/Body/Base": "Font(family: \"Noto Sans JP\", style: Regular, size: 16, weight: 400, lineHeight: 1.7999999523162842, letterSpacing: 0)"
+      }
+    },
+    "commonDesignSystemDetail": {
+      "file": "common-design-system",
+      "nodeId": "3493:278",
+      "url": "https://www.figma.com/design/YqtABepcN0c3zQqHfT33dN/%F0%9F%8E%A8FANTS%E5%85%B1%E9%80%9A%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0?node-id=3493-278&m=dev&t=p6RsCFxjXKHBbxuv-1",
+      "authority": "supporting_for_guidelines",
+      "coverageScope": "linked_figma_page_canvas_full_metadata",
+      "metadataNodeCount": 1459,
+      "pageWideCoverage": true,
+      "fileWideCoverage": false,
+      "topLevelNodes": [
+        {
+          "nodeId": "4445:1300",
+          "type": "frame",
+          "name": "ライティング"
+        },
+        {
+          "nodeId": "4681:663",
+          "type": "frame",
+          "name": "データ"
+        },
+        {
+          "nodeId": "4993:282",
+          "type": "frame",
+          "name": "デバイス"
+        },
+        {
+          "nodeId": "5521:10863",
+          "type": "section",
+          "name": "UIガイドライン"
+        },
+        {
+          "nodeId": "4445:1301",
+          "type": "frame",
+          "name": "情報設計ルール"
+        },
+        {
+          "nodeId": "4445:1299",
+          "type": "frame",
+          "name": "デザインシステム"
+        },
+        {
+          "nodeId": "4968:2490",
+          "type": "section",
+          "name": "GuidelineComponent"
+        }
+      ],
+      "observedSections": [
+        "ライティング",
+        "データ",
+        "デバイス",
+        "UIガイドライン",
+        "情報設計ルール",
+        "デザインシステム",
+        "GuidelineComponent",
+        "Button",
+        "Chips",
+        "Switch",
+        "IconButton",
+        "Breadcrumb",
+        "Pagination",
+        "Link",
+        "Spinner",
+        "Skeleton",
+        "ProgressBar",
+        "Alert",
+        "ModalDialog",
+        "Dialog",
+        "Toast",
+        "Overlay",
+        "Banner",
+        "Label",
+        "Table",
+        "Tooltip",
+        "Upload",
+        "Input",
+        "TextArea",
+        "Select",
+        "Checkbox",
+        "RadioButton",
+        "ToggleButton",
+        "Navigation",
+        "PageHeader",
+        "MetricCard",
+        "FormContainer",
+        "ButtonContainer"
+      ],
+      "notes": [
+        "This capture covers the full metadata subtree of the linked page/canvas node 3493:278.",
+        "This does not prove that every page in the Figma file has been captured.",
+        "The common design-system file includes behavior, component, writing, device, and information architecture guidelines.",
+        "Some variable definitions in this node contain older blue or black primary button values.",
+        "Do not promote those older primary colors above the latest Brand Asset color tokens."
+      ],
+      "guidelineExtracts": {
+        "writing": {
+          "objectSpecificActions": "選択済みオブジェクトに対するタスクは名詞または体言止めを使う。例: 保存、削除、送信。",
+          "taskStartActions": "タスク開始後に対象を選ぶ場合は動詞を使う。例: 投票する、購入する。",
+          "successMessage": "何が起きたかを短く書く。次の行動は書かないか任意にする。",
+          "errorMessage": "原因と対処のヒントを書く。ユーザー責任にしない。",
+          "cautionMessage": "結果を先に書き、取り消し不可は必ず明示する。",
+          "formHelpText": "一文の場合は最後の句点なし。二文以上は句点あり。"
+        },
+        "device": {
+          "web": "Webと管理画面はPC/Tablet/Mobileで使える設計にする。TabletはPC表示を許容しつつレスポンシブ確認を行う。",
+          "serviceSales": "サービス販売系のWeb導線はMobile-firstで確認する。",
+          "app": "アプリはTablet/Mobileを確認し、将来的なTablet最適化も考慮する。"
+        },
+        "interactionStates": {
+          "defaultSet": "Default, Hover, Active, Focused, Disabledを基本状態として扱う。",
+          "active": "Activeは押下中の状態。",
+          "focused": "Focusedはタップ後やTab移動後に対象として残る状態。"
+        },
+        "chips": {
+          "useFor": "選択、トグル、フィルタなど状態変化を起こす要素に使う。",
+          "doNotUseFor": "表示だけの場合はLabelを使う。"
+        },
+        "button": {
+          "useFor": "Buttonはアクションやイベント発火に使う。",
+          "primaryLimit": "1つの画面またはローカル領域にPrimaryボタンは原則1つ。",
+          "pairedButtons": "横並びのボタンは左にSecondary、右にPrimary。",
+          "priority": "Button Primary、Button Secondary、GhostButtonの順に優先度を下げる。",
+          "sizes": "Sサイズは最小幅なし。Mサイズは最小幅106px。",
+          "destructive": "削除など破壊的操作は視覚的に区別し、確認フローを推奨する。"
+        },
+        "switch": {
+          "useFor": "ON/OFF設定や即時反映の設定切替に使う。",
+          "states": "OFF, ON, Disabledを用意し、アイコン表示と色の整合性を確認する。"
+        },
+        "iconButton": {
+          "useFor": "単体アイコンで意味が即時に認識できるアクションに使う。",
+          "fallback": "アクションが伝わりにくい場合はテキストとアイコンを併用する。",
+          "closeButton": "Toastの閉じるボタンや関連リンクの丸型アイコンボタンに使える。"
+        },
+        "breadcrumb": {
+          "visibility": "階層が2以上、または親階層への導線が必要な場合のみ表示する。",
+          "singleLevel": "単階層またはトップレベルでは非表示。",
+          "labels": "実際の画面名やメニュー名と同じラベルを使う。",
+          "currentPage": "現在ページは下線なし。過去階層は下線あり。",
+          "inactive": "戻り先が明確でない場合は非リンクのミュート表示にする。"
+        },
+        "pagination": {
+          "placement": "テーブル下部中央に配置する。",
+          "visibility": "2ページ以上ある場合のみ表示し、1ページだけなら非表示。",
+          "range": "先頭ページと最終ページは常に表示する。",
+          "mobile": "Mobile表示も用意する。"
+        },
+        "link": {
+          "useFor": "ページ遷移や情報参照に使う。",
+          "doNotUseFor": "保存、削除など主要アクションには使わずButtonを使う。",
+          "external": "外部リンクは右上矢印アイコンを末尾につける。",
+          "icons": "装飾だけのアイコンは避け、同じ意味には同じアイコンを使う。"
+        },
+        "loading": {
+          "spinner": "データ取得や処理完了待ちに使う。画面全体またはセクション中央に配置する。",
+          "skeleton": "コンテンツ読み込み中に使う。",
+          "progressBar": "任意の処理進行率を示す場合に使う。"
+        },
+        "alert": {
+          "useFor": "ページ内の特定要素や状態に関する情報を伝える。",
+          "types": "Neutral, Info, Success, Error, Warningを目的に応じて使う。",
+          "distinction": "一時通知はToast、必読や永続表示はNotification、意思決定はDialogを使う。"
+        },
+        "modalDialog": {
+          "alignment": "通常のテキストと見出しはPC/Mobileとも左揃え。メッセージ性の強い中型Modalは中央揃えを許容する。",
+          "buttons": "共通MサイズButtonへ統一する。",
+          "closeIcon": "Xアイコン閉じは非推奨。閉じる、キャンセルなどのボタンを使う。",
+          "primary": "意思決定やデータ変更はPrimary。",
+          "secondary": "データ変更のない閉じる、キャンセル、戻るはSecondary。",
+          "backgroundCloseAllowed": "編集なし、必須選択なし、意思決定なしの場合のみ背景クリックで閉じてもよい。",
+          "backgroundCloseBlocked": "削除、警告、必須選択、未保存編集がある場合は背景クリックで閉じない。",
+          "scrolling": "内容が長い場合はボタンエリアを固定し、コンテンツだけスクロールする。Mobile実機相当で確認する。"
+        },
+        "dialog": {
+          "useFor": "通常のWeb/管理画面上の確認や案内に使う。",
+          "titleRequired": "補足説明が必要、または本文が2文以上の場合はタイトルあり。",
+          "titleOmitted": "一文で明確、またはタイトルが冗長になる場合はタイトルなし。",
+          "patterns": "未保存離脱、削除確認、権限不足、完了案内などの用途を持つ。"
+        },
+        "toast": {
+          "useFor": "短時間で消えるフィードバックに使う。",
+          "doNotUseFor": "必読、永続表示、明示的クローズ必須はNotificationを使う。",
+          "duration": "1行は4秒、2行は6から7秒、長文は8秒程度。",
+          "animation": "translateY約60pxの控えめなスライドアップ/フェードイン、スライドダウン/フェードアウト。",
+          "pc": "PCはステータスアイコン、テキスト、閉じるを表示。",
+          "mobile": "Mobileはテキストと閉じるだけ。",
+          "placement": "主要アクションを隠さない。右下主要操作がある場合は下部100px程度を空ける。"
+        },
+        "overlay": {
+          "useFor": "ユーザーの注意を集中させ、背景操作を制限する。",
+          "consistency": "同一画面内のoverlay強度は統一する。",
+          "modal": "Web modal overlayはMedium #000000/40%。",
+          "stacked": "重ねる場合はLight #000000/20%。"
+        },
+        "banner": {
+          "useFor": "画面全体や体験全体に関わる重要情報に使う。",
+          "close": "明示的な閉じる操作を用意する。",
+          "priority": "複数ある場合はError, Warning, Info, Success, Neutralの順で最重要のみ出す。",
+          "placement": "ヘッダー下16pxに配置する。"
+        },
+        "label": {
+          "useFor": "ステータス、属性、情報、セグメントの表示に使う。",
+          "doNotUseFor": "クリック可能なものには使わずChipsを使う。",
+          "behavior": "HoverやClickは持たせない。"
+        },
+        "table": {
+          "useFor": "列ごとの比較や反復データのスキャンに使う。",
+          "useListInstead": "行ごとに読む体験ならListを使う。",
+          "width": "列幅は内容に従い、最長データが広がる。",
+          "horizontalScroll": "列が画面幅を超える場合は横スクロール。",
+          "verticalScroll": "原則テーブル縦スクロールは使わない。必要時はPCでテーブル領域、Mobileではページ全体をスクロール。",
+          "rows": "標準は20行とPagination。",
+          "mobile": "Mobileでは省略表示を許容し、Tooltip方針に従う。"
+        },
+        "tooltip": {
+          "iconSource": "Font Awesome 6.7.2 Regular styleが参照されている。"
+        },
+        "upload": {
+          "source": "古いUploadデザインは共通デザインシステムに置換する。"
+        },
+        "input": {
+          "useFor": "短い1行入力はInput、複数行はTextArea。",
+          "inputUnit": "TitleLabelUnit, Input, Placeholder, Icon, Prefix/Suffix, FooterUnitで構成できる。",
+          "footerUnit": "ErrorText, CharacterCount, bottom supportを置く。",
+          "validation": "基本は保存や送信時に検証し、エラーは入力直下に出す。"
+        },
+        "select": {
+          "useFor": "選択肢から選ぶ場合に使う。",
+          "unit": "SelectUnitはタイトル、Select、Placeholder、Footerで構成する。",
+          "scroll": "候補が5件以上ならMenuListをスクロールする。",
+          "multiSelect": "複数選択では選択しても候補メニューを閉じない。",
+          "emptyText": "候補なしは「該当する候補がありません」。",
+          "networkErrorText": "通信失敗時は「再度お試しください」。"
+        },
+        "textArea": {
+          "useFor": "複数行テキスト入力に使う。",
+          "doNotUseFor": "1行入力はInputを使う。",
+          "resize": "リサイズハンドルは基本的に使わず、固定高さと内部スクロールで扱う。",
+          "characterCount": "文字数制限がある場合はFooterに文字数を表示する。"
+        },
+        "checkboxRadio": {
+          "unit": "TitleLabelUnit, control, FooterUnitで構成する。",
+          "states": "SelectedとDisabled selected状態を用意する。"
+        },
+        "radius": {
+          "smallUi": "xs-smはInput, Button, Label, Dropdownなど小さなUIに使う。",
+          "mediumContainers": "sm-mdはToast, Callout, BottomSheetなど中型コンテナに使う。",
+          "largeSurfaces": "lg以上はModalやSheetに使う。",
+          "full": "fullはIconButton, Chipsなど円形UIに使う。"
+        },
+        "toggleButton": {
+          "useFor": "関連する選択肢、コンテンツフィルタ、同一画面内の絞り込みに使う。",
+          "selection": "必ず1つは選択状態にし、全解除はしない。",
+          "count": "推奨は2から5個で、短い名詞ラベルを使う。",
+          "vsTab": "ToggleButtonはページ遷移なしの絞り込み。Tabはページや大きなセクション切替でURL変更もあり得る。"
+        },
+        "informationArchitecture": {
+          "stateTables": "未送信/送信済み、未読/既読、公開/非公開、手動/自動、ON/OFFなどは表示、操作可否、色、文言を状態表で定義する。"
+        },
+        "designSystemOperation": {
+          "commonComponentCreation": "共通DS追加前に相談し、利用シーンを理解して合意した上で作成、レビュー、公開する。"
+        }
+      }
+    }
+  }
+}

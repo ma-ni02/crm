@@ -1,0 +1,27 @@
+{
+  "name": "input",
+  "summary": "Inputs capture short-form text, search queries, and structured form values.",
+  "variants": [
+    "default",
+    "error",
+    "disabled"
+  ],
+  "dos": [
+    "Pair every input with a visible label.",
+    "Use helper text only when it prevents likely confusion.",
+    "Keep widths consistent inside the same form region."
+  ],
+  "donts": [
+    "Do not use placeholder text as the only label.",
+    "Do not mix too many input sizes in one form.",
+    "Do not hide error states until after submission when inline validation is expected."
+  ],
+  "aiHints": {
+    "preferredPadding": "spacing.4 and spacing.3",
+    "preferredRadius": "radius.sm",
+    "textStyle": "typography.pc.body.base",
+    "borderColor": "color.border",
+    "focusBorderColor": "color.borderActive",
+    "backgroundColor": "color.surface"
+  }
+}

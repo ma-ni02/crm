@@ -1,0 +1,21 @@
+{
+  "spacing": {
+    "none": { "value": "0px" },
+    "2": { "value": "8px" },
+    "3": { "value": "12px" },
+    "4": { "value": "16px" },
+    "5": { "value": "20px" },
+    "6": { "value": "24px" },
+    "8": { "value": "32px" },
+    "16": { "value": "64px" },
+    "20": { "value": "80px" },
+    "extraSmall": { "value": "8px" },
+    "small": { "value": "12px" },
+    "medium": { "value": "16px" },
+    "comfortable": { "value": "20px" },
+    "extraLarge": { "value": "24px" },
+    "twoExtraLarge": { "value": "32px" },
+    "sectionY": { "value": "64px" },
+    "sectionXPc": { "value": "80px" }
+  }
+}

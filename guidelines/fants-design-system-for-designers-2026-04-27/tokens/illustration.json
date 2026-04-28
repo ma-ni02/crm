@@ -1,0 +1,9 @@
+{
+  "illustration": {
+    "usage": { "value": "cover art, onboarding, and empty-states" },
+    "surface": { "value": "color.primarySoft" },
+    "accent": { "value": "color.primary" },
+    "highlight": { "value": "color.ctaTo" },
+    "tone": { "value": "geometric, editorial, warm, supportive" }
+  }
+}

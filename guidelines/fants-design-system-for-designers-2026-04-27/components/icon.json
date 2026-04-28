@@ -1,0 +1,31 @@
+{
+  "name": "icon",
+  "summary": "Icons support labeling, state cues, and compact actions across app and web surfaces.",
+  "variants": [
+    "leading",
+    "trailing",
+    "standalone",
+    "duotone"
+  ],
+  "dos": [
+    "Prefer Font Awesome 7 assets from the registered design source.",
+    "Pair standalone icons with a tooltip or accessible label when meaning is not obvious.",
+    "Keep icon size aligned to text density and interaction target.",
+    "Choose from the documented packs: brands, 7 free, or 7 pro.",
+    "For duotone icons, provide both icon-name layers and follow the # and ## suffix convention."
+  ],
+  "donts": [
+    "Do not mix multiple icon families in one surface.",
+    "Do not use decorative icons where text hierarchy already communicates the same meaning.",
+    "Do not use standalone icons for destructive actions without strong affordance.",
+    "Do not assume duotone icon-name values persist when switching in and out of duotone variants."
+  ],
+  "aiHints": {
+    "preferredSource": "iconography.source",
+    "preferredSize": "iconography.defaultSize",
+    "denseSize": "iconography.denseSize",
+    "touchTarget": "iconography.touchTarget",
+    "availablePacks": "iconography.packs",
+    "duotoneSuffixRule": "iconography.duotoneSuffixRule"
+  }
+}

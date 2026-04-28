@@ -1,0 +1,27 @@
+{
+  "name": "modal",
+  "summary": "Modals are reserved for confirmation, focused decision points, and short interrupted flows.",
+  "structure": [
+    "title",
+    "short explanation",
+    "primary action",
+    "secondary or dismissive action"
+  ],
+  "dos": [
+    "Use clear titles that explain the decision or task.",
+    "Keep modal content compact and easy to scan.",
+    "Make the main action visually distinct from dismissive actions."
+  ],
+  "donts": [
+    "Do not place long multi-step workflows in a modal without a strong reason.",
+    "Do not use more than one visually primary action.",
+    "Do not remove the close or cancel path unless the flow is truly mandatory."
+  ],
+  "aiHints": {
+    "preferredSurface": "color.surface",
+    "preferredRadius": "radius.lg",
+    "preferredShadow": "shadow.md",
+    "titleStyle": "typography.pc.title.h3",
+    "overlayColor": "color.overlayDark"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "shadow": {
+    "sm": { "value": "0 4px 16px rgba(31, 44, 62, 0.06)" },
+    "md": { "value": "0 8px 24px rgba(31, 44, 62, 0.08)" },
+    "lg": { "value": "0 24px 80px rgba(31, 44, 62, 0.10)" },
+    "cta": { "value": "0 6px 20px rgba(255, 82, 112, 0.35)" }
+  }
+}
